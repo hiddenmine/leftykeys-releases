@@ -8,7 +8,7 @@
             <sparkle:version>4</sparkle:version>
             <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://raw.githubusercontent.com/hiddenmine/leftykeys-releases/main/macos/LeftyKeys_macos-universal_v1.2.1.zip" length="3990936" type="application/octet-stream" sparkle:edSignature="TGAMuDZQWGYYHjJFk8S+4ZdgrEdSJfT49mT/wpArPU1jXpJHStfrVjS0CzYsXISwTfAlKeFMSeLiud/eMYoaCA=="/>
+            <enclosure url="https://github.com/hiddenmine/leftykeys-releases/releases/download/macos-v1.2.1/LeftyKeys_macos-universal_v1.2.1.zip" length="3990936" type="application/octet-stream" sparkle:edSignature="TGAMuDZQWGYYHjJFk8S+4ZdgrEdSJfT49mT/wpArPU1jXpJHStfrVjS0CzYsXISwTfAlKeFMSeLiud/eMYoaCA=="/>
         </item>
     </channel>
 </rss>

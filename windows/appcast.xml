@@ -6,11 +6,12 @@
     <description>Most recent updates to LeftyKeys for Windows</description>
     <language>en</language>
 
-    <!-- Newest release first. Every enclosure needs an exact byte `length` and an
-         `edSignature` produced by:
-             netsparkle-generate-appcast --generate-signature <installer.exe>
+    <!-- Newest release first. Every enclosure needs an exact byte length and an
+         edSignature produced by netsparkle-generate-appcast (see README).
          A wrong length, a bad signature or an unparseable sparkle:version all fail
-         SILENTLY - the app just reports it is up to date. -->
+         SILENTLY: the app simply reports it is up to date.
+         Note for editors: a double hyphen is not legal inside an XML comment, so
+         command line flags cannot be written out here. -->
 
     <item>
       <title>Version 1.0.0</title>

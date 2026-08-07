@@ -15,11 +15,24 @@ update check into a 404.
 Installer binaries are **not committed** — they are attached to GitHub Releases. A 47 MB
 file per version would live in git history forever, and GitHub refuses pushes over 100 MB.
 
+## Tag convention
+
+Both platforms release from this one repository, so tags are prefixed by platform and a
+bare `v1.0.0` is never used — otherwise Windows 1.0.0 and macOS 1.0.0 collide.
+
+```
+windows-v1.0.0     LeftyKeys for Windows 1.0.0
+macos-v1.0.0       LeftyKeys for macOS 1.0.0
+```
+
+Give releases a title that names the platform too (`LeftyKeys for Windows 1.0.0`), since the
+release list shows both side by side.
+
 ## Publishing a Windows release
 
 1. Build: `.\scripts\build.ps1 -CertificateThumbprint <thumbprint>` in the app repo.
-2. Create a GitHub Release here tagged `v<version>` and attach
-   `LeftyKeys-Setup-<version>.exe`.
+2. Create a GitHub Release here tagged `windows-v<version>`, titled
+   `LeftyKeys for Windows <version>`, and attach `LeftyKeys-Setup-<version>.exe`.
 3. Sign it and read the exact size:
 
    ```powershell

@@ -3,22 +3,20 @@
     <channel>
         <title>LeftyKeys</title>
         <item>
-            <title>1.4</title>
-            <pubDate>Fri, 27 Nov 2026 01:36:49 +0300</pubDate>
-            <sparkle:version>6</sparkle:version>
-            <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+            <title>1.5</title>
+            <pubDate>Sat, 28 Nov 2026 00:29:02 +0300</pubDate>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>LeftyKeys 1.4</h2>
+            <description><![CDATA[<h2>LeftyKeys 1.5</h2>
 <ul>
-  <li><b>Subscription plans</b> — after your free trial, choose <b>Monthly ($2.99)</b> or <b>Yearly ($24.99, save 30%)</b>. One subscription covers up to 2 Macs, and you can cancel any time.</li>
-  <li><b>Longer free trial</b> — now <b>15 days</b> (was 3), no account needed.</li>
-  <li><b>New checkout &amp; licensing</b> — payments and license keys now run through Dodo Payments. Your license key is emailed to the address you enter at checkout, so use a valid email.</li>
-  <li><b>Clearer buy screen</b> — new Monthly / Yearly buttons, a notice about the license-key email, and links to the Privacy Policy, Terms and License Agreement.</li>
-  <li><b>Fix</b> — “Show Tutorial” in Settings now opens the keyboard tour directly.</li>
-  <li><b>Polish</b> — the welcome screen shows the app icon and uses larger text.</li>
+  <li><b>LeftyKeys is now free</b> — no trial, no subscription and no license key needed.</li>
+  <li><b>Optional Supporter plans</b> — support development monthly, yearly or one-time at leftykeyboard.com/en/supporters. Supporters get a ♥ badge in the app and can choose to have their name listed on the website.</li>
+  <li><b>Simpler welcome and Settings</b> — the license and trial screens are gone; Settings has a new Support section.</li>
+  <li><b>Existing users</b> — your swaps keep working exactly as before.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/hiddenmine/leftykeys-releases/releases/download/macos-v1.4/LeftyKeys_macos-universal_v1.4.zip" length="4107730" type="application/octet-stream" sparkle:edSignature="trB4t+hUL0h1LLVQTADo0D6+S2nKpzY1T8j6A/82OY21swnCpljOWwBINCqnZS3NRWKS9SDn/0+QN+QescA+Cw=="/>
+            <enclosure url="https://github.com/hiddenmine/leftykeys-releases/releases/download/macos-v1.5/LeftyKeys_macos-universal_v1.5.zip" length="4053649" type="application/octet-stream" sparkle:edSignature="N4lT+Zc69HjZoLi9P24v+CInVPQsLUR4meCosAtIKp3y3OkSp3tSlh9+NUq1BhLmFUjB8oV+8hY54P9/75FaCQ=="/>
         </item>
     </channel>
 </rss>

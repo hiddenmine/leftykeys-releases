@@ -3,20 +3,18 @@
     <channel>
         <title>LeftyKeys</title>
         <item>
-            <title>1.5</title>
-            <pubDate>Sat, 28 Nov 2026 00:29:02 +0300</pubDate>
-            <sparkle:version>7</sparkle:version>
-            <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+            <title>1.5.1</title>
+            <pubDate>Sat, 28 Nov 2026 01:32:21 +0300</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>LeftyKeys 1.5</h2>
+            <description><![CDATA[<h2>LeftyKeys 1.5.1</h2>
 <ul>
-  <li><b>LeftyKeys is now free</b> — no trial, no subscription and no license key needed.</li>
-  <li><b>Optional Supporter plans</b> — support development monthly, yearly or one-time at leftykeyboard.com/en/supporters. Supporters get a ♥ badge in the app and can choose to have their name listed on the website.</li>
-  <li><b>Simpler welcome and Settings</b> — the license and trial screens are gone; Settings has a new Support section.</li>
-  <li><b>Existing users</b> — your swaps keep working exactly as before.</li>
+  <li><b>Anonymous install count</b> — the app now sends a random install ID, the app version and the macOS version about once a day, so we can count active installs. Never keystrokes or anything personal. Turn it off in <b>Settings → Share anonymous usage count</b>.</li>
+  <li><b>Everything else is unchanged</b> — your swaps keep working exactly as before.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/hiddenmine/leftykeys-releases/releases/download/macos-v1.5/LeftyKeys_macos-universal_v1.5.zip" length="4053649" type="application/octet-stream" sparkle:edSignature="N4lT+Zc69HjZoLi9P24v+CInVPQsLUR4meCosAtIKp3y3OkSp3tSlh9+NUq1BhLmFUjB8oV+8hY54P9/75FaCQ=="/>
+            <enclosure url="https://github.com/hiddenmine/leftykeys-releases/releases/download/macos-v1.5.1/LeftyKeys_macos-universal_v1.5.1.zip" length="4060750" type="application/octet-stream" sparkle:edSignature="I5nmvL2V+JlpPaWOcrESz56/xkjoqTT9cnfoKJVPHbcaQAleol7J7u9uKdvL/DbWg1uEpe/LhEheyg2UFGOrBQ=="/>
         </item>
     </channel>
 </rss>
